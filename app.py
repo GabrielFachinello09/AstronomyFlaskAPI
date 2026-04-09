@@ -16,4 +16,4 @@ def new():
     return "🔴 About Mars: Mars is the fourth planet from the Sun and is often called the “Red Planet” due to its reddish appearance, which is caused by iron oxide (rust) on its surface. Mars is smaller than Earth and has a much thinner atmosphere, composed mostly of carbon dioxide. Because of this, temperatures on Mars are very cold, often dropping far below freezing. The planet has some fascinating geographical features, including Olympus Mons, the largest volcano in the solar system, and Valles Marineris, a massive canyon system that stretches for thousands of kilometers. A day on Mars, known as a “sol,” lasts about 24.6 hours, which is very similar to a day on Earth. However, a year on Mars is much longer, taking about 687 Earth days to orbit the Sun. Scientists believe that Mars once had liquid water on its surface, and today, there is evidence of ice at its poles. Because of this, Mars is one of the most studied planets in the search for past or present life beyond Earth."
 
 if __name__ == '__main__':
-    app.run(host='0.0.0.0', port=80)
+    app.run(host='0.0.0.0', port=8000)
